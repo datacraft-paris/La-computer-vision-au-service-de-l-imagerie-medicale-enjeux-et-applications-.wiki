@@ -1,0 +1,15 @@
+Welcome to the La-computer-vision-au-service-de-l-imagerie-medicale-enjeux-et-applications- wiki!
+
+# This Wiki is used to describe how the project works
+
+Ceci est un essai
+***
+this is another try
+***
+
+bq. To see how this works and what that does
+Here is another line
+
+And some text
+
+
